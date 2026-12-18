@@ -76,3 +76,7 @@ Optional, in Zed's `settings.json`. These are the defaults:
 `server/server.js` is the language server and `src/lib.rs` starts it. Run the
 tests with `node --test test/server.test.js`. After a change, click **Rebuild**
 on the extension in Zed.
+
+## Licence
+
+[MIT](LICENSE)
