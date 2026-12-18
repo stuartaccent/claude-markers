@@ -1,0 +1,22 @@
+id = "claude-markers"
+name = "Claude Markers"
+version = "0.1.0"
+schema_version = 1
+authors = ["Stuart George"]
+description = "Write {{ claude: do something }} in a file and have Claude Code replace it with real code."
+repository = "https://github.com/stuartaccent/claude-markers"
+
+[language_servers.claude-markers]
+name = "Claude Markers"
+languages = ["Go", "TypeScript", "TSX", "JavaScript", "Python", "HTML", "CSS", "Templ", "SQL"]
+
+[language_servers.claude-markers.language_ids]
+"Go" = "go"
+"TypeScript" = "typescript"
+"TSX" = "typescriptreact"
+"JavaScript" = "javascript"
+"Python" = "python"
+"HTML" = "html"
+"CSS" = "css"
+"Templ" = "templ"
+"SQL" = "sql"
